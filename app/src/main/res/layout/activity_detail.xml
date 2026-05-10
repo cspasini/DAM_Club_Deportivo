@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Detalle de Actividad"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/text"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- TARJETA -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#FFFFFF">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Natación"
+                android:textSize="24sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Profesor: Carlos Gómez"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Días: Lunes y Miércoles"
+                android:layout_marginTop="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Horario: 18:00 hs"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <!-- BOTONES -->
+
+        <Button
+            android:id="@+id/btnConCupo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Con cupo"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/gray"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnCompartirActividad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Compartir"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/primary"/>
+
+        <Button
+            android:id="@+id/btnDescargarActividad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Descargar"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/secondary"/>
+
+    </LinearLayout>
+
+</ScrollView>

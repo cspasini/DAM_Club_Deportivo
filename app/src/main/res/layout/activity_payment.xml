@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestión de Pagos"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/text"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnCuota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pago de Cuota"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnActividad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pago de Actividad"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnDiario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pago Diario"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>

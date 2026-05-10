@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PrimerProyectoDAM2026">
+        <activity
+            android:name=".ReportsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AttendanceListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AttendanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProfessorManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TodayActivitiesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ExpiredFeesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ReportManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConsultActivityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterActivityActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MemberCardDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".GenerateCardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterProfessorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterNonMemberActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UserManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DailyPaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MembershipPaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterMemberActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
