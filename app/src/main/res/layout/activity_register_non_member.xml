@@ -8,6 +8,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
+        android:gravity="center"
         android:padding="24dp">
 
         <TextView
@@ -21,7 +22,7 @@
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="580dp"
+            android:layout_height="460dp"
             android:layout_marginHorizontal="18dp"
             android:background="@drawable/rounded_corners"
             android:backgroundTint="@color/primary"
@@ -31,6 +32,7 @@
             android:paddingVertical="24dp">
 
             <EditText
+                android:id="@+id/etNombre"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:backgroundTint="@color/background"
@@ -38,6 +40,7 @@
                 android:textColorHint="@color/background" />
 
             <EditText
+                android:id="@+id/etApellido"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
@@ -46,6 +49,7 @@
                 android:textColorHint="@color/background" />
 
             <EditText
+                android:id="@+id/etDni"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
@@ -55,6 +59,7 @@
                 android:textColorHint="@color/background" />
 
             <EditText
+                android:id="@+id/etTelefono"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
@@ -63,14 +68,14 @@
                 android:inputType="phone"
                 android:textColorHint="@color/background" />
 
-            <EditText
+            <!-- <EditText
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:backgroundTint="@color/background"
                 android:hint="Mail"
                 android:inputType="textEmailAddress"
-                android:textColorHint="@color/background" />
+                android:textColorHint="@color/background" /> -->
 
             <TextView
                 android:layout_width="wrap_content"
@@ -81,17 +86,20 @@
                 android:textStyle="bold" />
 
             <RadioGroup
+                android:id="@+id/rgAptoFisico"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal">
 
                 <RadioButton
+                    android:id="@+id/rbSi"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Sí"
                     android:textColor="@color/background" />
 
                 <RadioButton
+                    android:id="@+id/rbNo"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="No"
@@ -99,22 +107,23 @@
 
             </RadioGroup>
 
-            <Button
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="32dp"
-                android:backgroundTint="@color/secondary"
-                android:text="Guardar"
-                android:textColor="#FFFFFF" />
-
-            <Button
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:backgroundTint="@color/gray"
-                android:text="Cancelar" />
         </LinearLayout>
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/secondary"
+            android:text="Guardar"
+            android:textColor="#FFFFFF" />
 
+        <Button
+            android:id="@+id/btnCancelar"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/gray"
+            android:text="Cancelar" />
 
     </LinearLayout>
 

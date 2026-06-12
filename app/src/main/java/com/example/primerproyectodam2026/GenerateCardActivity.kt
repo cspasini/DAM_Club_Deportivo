@@ -3,36 +3,103 @@ package com.example.primerproyectodam2026
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
+import android.widget.SearchView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
 
 class GenerateCardActivity : AppCompatActivity() {
+    private lateinit var helper: SQLiteHelper
+    private lateinit var adapter: SocioCarnetAdapter
+
+    private var listaSocios = mutableListOf<Persona>()
+
+    private var listaFiltrada = mutableListOf<Persona>()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_generate_card)
 
-        val btnVerDetalle =
-            findViewById<Button>(R.id.btnVerDetalle)
 
-        val btnDescargar =
-            findViewById<Button>(R.id.btnDescargar)
+        helper = SQLiteHelper(this)
 
-        btnVerDetalle.setOnClickListener {
+        val rvSocios =
+            findViewById<RecyclerView>(
+                R.id.rvSocios
+            )
 
-            val intent =
-                Intent(this, MemberCardDetailActivity::class.java)
+        val svBuscarSocio = findViewById<SearchView>(
+            R.id.svBuscarSocio
+        )
 
-            startActivity(intent)
-        }
+        // Cargar socios
+        listaSocios = helper.obtenerSocios()
+        listaFiltrada = listaSocios.toMutableList()
 
-        btnDescargar.setOnClickListener {
+        adapter = SocioCarnetAdapter(listaFiltrada)
 
-            Toast.makeText(
-                this,
-                "Éxito descarga completa",
-                Toast.LENGTH_LONG
-            ).show()
-        }
+        rvSocios.layoutManager =
+            LinearLayoutManager(this)
+
+        rvSocios.adapter =
+            adapter
+
+        // Configurar la Busqueda
+        svBuscarSocio.setOnQueryTextListener(
+            object : SearchView.OnQueryTextListener {
+
+                override fun onQueryTextSubmit(
+                    query: String?
+                ): Boolean {
+                    return false
+                }
+
+                override fun onQueryTextChange(
+                    newText: String?
+                ): Boolean {
+
+                    filtrarSocios(
+                        newText ?: ""
+                    )
+
+                    return true
+                }
+            }
+        )
+    }
+
+    //Metodo de filtro Socios
+    private fun filtrarSocios(
+        texto: String
+    ) {
+
+        listaFiltrada.clear()
+
+        listaFiltrada.addAll(
+
+            listaSocios.filter {
+
+                it.nombre.contains(
+                    texto,
+                    ignoreCase = true
+                )
+
+                        ||
+
+                        it.apellido.contains(
+                            texto,
+                            ignoreCase = true
+                        )
+
+                        ||
+
+                        it.dni.contains(
+                            texto
+                        )
+            }
+        )
+
+        adapter.notifyDataSetChanged()
     }
 }

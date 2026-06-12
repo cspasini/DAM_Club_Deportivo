@@ -20,83 +20,19 @@
             android:layout_marginBottom="24dp"/>
 
         <SearchView
+            android:id="@+id/svBuscarSocio"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:queryHint="Buscar socio"/>
+            android:iconifiedByDefault="false"
+            android:queryHint="Buscar socio por nombre o DNI"/>
 
-        <!-- SOCIO DESPLEGADO -->
-
-        <LinearLayout
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvSocios"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:background="#FFFFFF"
-            android:padding="16dp"
-            android:layout_marginTop="24dp">
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="16dp"/>
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Juan Pérez - DNI 32123456"
-                android:textStyle="bold"
-                android:textSize="18sp"/>
-
-            <Button
-                android:id="@+id/btnVerDetalle"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Ver detalle"
-                android:layout_marginTop="12dp"
-                android:backgroundTint="@color/primary"/>
-
-        </LinearLayout>
-
-        <!-- SOCIOS SIMPLES -->
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="María Gómez ▼"
-            android:textSize="18sp"
-            android:padding="16dp"
-            android:layout_marginTop="12dp"
-            android:background="#FFFFFF"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Carlos López ▼"
-            android:textSize="18sp"
-            android:padding="16dp"
-            android:layout_marginTop="12dp"
-            android:background="#FFFFFF"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Lucía Fernández ▼"
-            android:textSize="18sp"
-            android:padding="16dp"
-            android:layout_marginTop="12dp"
-            android:background="#FFFFFF"/>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Pedro Martínez ▼"
-            android:textSize="18sp"
-            android:padding="16dp"
-            android:layout_marginTop="12dp"
-            android:background="#FFFFFF"/>
-
-        <Button
-            android:id="@+id/btnDescargar"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Descargar"
-            android:layout_marginTop="24dp"
-            android:backgroundTint="@color/secondary"
-            android:textColor="#FFFFFF"/>
 
     </LinearLayout>
 

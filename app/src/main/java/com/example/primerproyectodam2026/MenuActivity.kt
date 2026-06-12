@@ -2,8 +2,10 @@ package com.example.primerproyectodam2026
 
 import android.os.Bundle
 import android.content.Intent
+import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
+import android.widget.TextView
 import android.widget.Toast
 
 import androidx.activity.enableEdgeToEdge
@@ -17,12 +19,47 @@ class MenuActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_menu)
 
+        val helper = SQLiteHelper(this)
+        helper.writableDatabase
+
+        val tvNombreUsuario =
+            findViewById<TextView>(
+                R.id.tvNombreUsuario
+            )
+
+        val tvRolUsuario =
+            findViewById<TextView>(
+                R.id.tvRolUsuario
+            )
+        val username =
+            intent.getStringExtra(
+                "USERNAME"
+            )
+
+        val rol =
+            intent.getStringExtra(
+                "ROL"
+            )
+
+        tvNombreUsuario.text =
+            username ?: "Usuario"
+
+        tvRolUsuario.text =
+            rol ?: "Sin rol"
+
+
         val cardUsuarios = findViewById<LinearLayout>(R.id.cardUsuarios)
         val cardPagos = findViewById<LinearLayout>(R.id.cardPagos)
         val cardActividades =
             findViewById<LinearLayout>(R.id.cardActividades)
         val cardReportes =
             findViewById<LinearLayout>(R.id.cardReportes)
+
+
+        val btnCerrarSesion =
+            findViewById<Button>(
+                R.id.btnCerrarSesion
+            )
 
         cardUsuarios.setOnClickListener {
 
@@ -42,17 +79,58 @@ class MenuActivity : AppCompatActivity() {
         }
         cardActividades.setOnClickListener {
 
-            val intent =
-                Intent(this, ActivityManagementActivity::class.java)
-
-            startActivity(intent)
-            cardReportes.setOnClickListener {
-
-                val intent =
-                    Intent(this, ReportManagementActivity::class.java)
-
-                startActivity(intent)
-            }
+            startActivity(
+                Intent(
+                    this,
+                    ActivityManagementActivity::class.java
+                )
+            )
         }
+
+        cardReportes.setOnClickListener {
+
+            startActivity(
+                Intent(
+                    this,
+                    ReportManagementActivity::class.java
+                )
+            )
+        }
+
+        btnCerrarSesion.setOnClickListener {
+
+            AlertDialog.Builder(this)
+                .setTitle("Cerrar sesión")
+                .setMessage(
+                    "¿Desea cerrar la sesión actual?"
+                )
+
+                .setPositiveButton(
+                    "Sí"
+                ) { _, _ ->
+
+                    val intent =
+                        Intent(
+                            this,
+                            MainActivity::class.java
+                        )
+
+                    intent.flags =
+                        Intent.FLAG_ACTIVITY_NEW_TASK or
+                                Intent.FLAG_ACTIVITY_CLEAR_TASK
+
+                    startActivity(intent)
+
+                    finish()
+                }
+
+                .setNegativeButton(
+                    "No",
+                    null
+                )
+
+                .show()
+        }
+
     }
 }

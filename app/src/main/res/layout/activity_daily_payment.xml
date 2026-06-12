@@ -8,6 +8,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
+        android:gravity="center"
         android:padding="24dp">
 
         <TextView
@@ -21,7 +22,7 @@
 
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="400dp"
+            android:layout_height="280dp"
             android:layout_marginHorizontal="18dp"
             android:background="@drawable/rounded_corners"
             android:backgroundTint="@color/primary"
@@ -56,22 +57,24 @@
                 android:layout_marginTop="16dp"
                 android:backgroundTint="@color/background" />
 
-            <Button
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="32dp"
-                android:backgroundTint="@color/secondary"
-                android:text="Pagar"
-                android:textColor="#FFFFFF" />
 
-            <Button
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:backgroundTint="@color/gray"
-                android:text="Cancelar" />
         </LinearLayout>
+        <Button
+            android:id="@+id/btnPagar"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="@color/secondary"
+            android:text="Pagar"
+            android:textColor="#FFFFFF" />
 
+        <Button
+            android:id="@+id/btnCancelar"
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/gray"
+            android:text="Cancelar" />
 
     </LinearLayout>
 

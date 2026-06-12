@@ -51,6 +51,15 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Generar Carnet"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="@color/primary"
+            android:textColor="#FFFFFF"/>
+
+        <Button
+            android:id="@+id/btnListaSocios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver lista de socios"
             android:backgroundTint="@color/primary"
             android:textColor="#FFFFFF"/>
 

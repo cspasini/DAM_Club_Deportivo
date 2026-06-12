@@ -23,6 +23,9 @@ class UserManagementActivity : AppCompatActivity() {
         val btnGenerarCarnet =
             findViewById<Button>(R.id.btnGenerarCarnet)
 
+        val btnListaSocios =
+            findViewById<Button>(R.id.btnListaSocios)
+
         btnRegistrarSocio.setOnClickListener {
             val intent =
                 Intent(this, RegisterMemberActivity::class.java)
@@ -47,6 +50,17 @@ class UserManagementActivity : AppCompatActivity() {
         btnGenerarCarnet.setOnClickListener {
             val intent =
                 Intent(this, GenerateCardActivity::class.java)
+
+            startActivity(intent)
+        }
+
+        btnListaSocios.setOnClickListener {
+
+            val intent =
+                Intent(
+                    this,
+                    SociosListActivity::class.java
+                )
 
             startActivity(intent)
         }

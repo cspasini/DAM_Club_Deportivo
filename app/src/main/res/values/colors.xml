@@ -2,11 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-    <color name="red">#E53935</color>
+    <color name="red">#E95552</color>
     <color name="primary">#1E88E5</color>
     <color name="secondary">#43A047</color>
     <color name="background">#F5F7FA</color>
     <color name="text">#333333</color>
-    <color name="gray">#757575</color>
+    <color name="gray">#78959595</color>
     <color name="shadow">#55000000</color>
 </resources>
